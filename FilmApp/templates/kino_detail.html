@@ -1,0 +1,15 @@
+<h1>{{ kino.nomi }}</h1>
+
+<p><strong>Direktor:</strong> {{ kino.direktor }}</p>
+<p><strong>Yil:</strong> {{ kino.chiqarilgan_yil }}</p>
+<p><strong>Janr:</strong> {{ kino.janr }}</p>
+<p><strong>Reyting:</strong> {{ kino.reyting }}</p>
+<p>{{ kino.tavfsif }}</p>
+
+{% if kino.video %}
+    <video width="720" controls>
+        <source src="{{ kino.video.url }}">
+    </video>
+{% else %}
+    <p>Video mavjud emas</p>
+{% endif %}

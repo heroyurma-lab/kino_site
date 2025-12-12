@@ -1,0 +1,9 @@
+<h1>Kino ro'yxati</h1>
+
+<ul>
+    {% for kino in kinolar %}
+        <li>
+            <a href="/kinolar/{{ kino.id }}/">{{ kino.nomi }}</a>
+        </li>
+    {% endfor %}
+</ul>
